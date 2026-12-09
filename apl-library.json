@@ -1,20 +1,20 @@
 {
-  "name": "faker_maytok_food",
-  "package": "faker_maytok_food",
-  "version": "1.0.0",
-  "title": "مكتبة faker_maytok_food — مكتبة faker_maytok_food للغة APL للغة APL",
-  "description": "مكتبة faker_maytok_food للغة APL. كلمات عربية للغة APL تلف حزمة faker_maytok_food.",
-  "entry": "faker_maytok_food_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "faker_maytok_food"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "faker_maytok_food"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-faker_maytok_food"
+ "name": "faker_maytok_food",
+ "package": "faker_maytok_food",
+ "version": "1.0.0",
+ "title": "مكتبة faker_maytok_food للغة APL",
+ "description": "مكتبة faker_maytok_food للغة APL. كلمات عربية للغة APL تلف حزمة faker_maytok_food.",
+ "entry": "faker_maytok_food_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "faker_maytok_food"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "faker_maytok_food"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-faker_maytok_food"
 }
