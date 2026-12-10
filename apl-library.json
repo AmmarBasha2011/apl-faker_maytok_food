@@ -3,7 +3,7 @@
  "package": "faker_maytok_food",
  "version": "1.0.0",
  "title": "مكتبة faker_maytok_food للغة APL",
- "description": "مكتبة faker_maytok_food للغة APL. كلمات عربية للغة APL تلف حزمة faker_maytok_food.",
+ "description": "توليد أسماء أطباق ووصفها بأسماء عربية: مزوّد بيانات للطعام في Faker.",
  "entry": "faker_maytok_food_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
